@@ -1,0 +1,45 @@
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+pip-*.txt
+
+# Environment / secrets
+.env
+.env.*
+*.secret
+
+# User configuration — managed via the UI or API, not committed
+presets.json
+
+# Survey output (may contain GPS coordinates)
+survey_data.json
+heatmap_*.png
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
